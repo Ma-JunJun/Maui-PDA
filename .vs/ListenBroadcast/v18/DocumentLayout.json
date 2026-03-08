@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast.csproj|d:\\users\\35897\\documents\\vsproject\\maui-pda\\listenbroadcast\\vm\\mainpagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast.csproj|solutionrelative:listenbroadcast\\vm\\mainpagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast\\ListenBroadcast.csproj|d:\\users\\35897\\documents\\vsproject\\maui-pda\\listenbroadcast\\vm\\mainpagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast\\ListenBroadcast.csproj|solutionrelative:listenbroadcast\\vm\\mainpagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "ListenBroadcast\\vm\\MainPageVM.cs",
               "ToolTip": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\vm\\MainPageVM.cs",
               "RelativeToolTip": "ListenBroadcast\\vm\\MainPageVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-08T00:25:43.443Z",
               "EditorCaption": ""

@@ -1,9 +1,0 @@
-<api type="release" assembly-name="ListenBroadcast" mvid="d6856d2680884e4e86e7d335791e6446">
-  <module assembly-name="ListenBroadcast" mvid="d6856d2680884e4e86e7d335791e6446" mvid-bytes="Jm2F1oiATk6G59M1eR5kRg==">
-    <types-scratch>
-      <entry key="crc6420b5d60c96f7faf9/MainApplication" java-name="crc6420b5d60c96f7faf9/MainApplication" managed-type-name="ListenBroadcast.MainApplication" token="33554442" />
-      <entry key="crc64d674609a9d93991f/BroadcastListenService" java-name="crc64d674609a9d93991f/BroadcastListenService" managed-type-name="ListenBroadcast.Services.BroadcastListenService" token="33554445" />
-      <entry key="crc649037c61f524c9f01/MainActivity" java-name="crc649037c61f524c9f01/MainActivity" managed-type-name="ListenBroadcast.Platforms.Android.MainActivity" token="33554446" />
-    </types-scratch>
-  </module>
-</api>
