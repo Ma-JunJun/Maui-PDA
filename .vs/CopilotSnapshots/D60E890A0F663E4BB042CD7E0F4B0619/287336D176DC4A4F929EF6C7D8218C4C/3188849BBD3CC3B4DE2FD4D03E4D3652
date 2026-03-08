@@ -1,0 +1,22 @@
+﻿using Android.Content;
+using ListenBroadcast.Entity;
+using ListenBroadcast.vm;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ListenBroadcast.Services
+{
+     internal class BroadcastListenService : Android.Content.BroadcastReceiver
+    {
+   
+
+        public override void OnReceive(Context? context, Intent? intent)
+        {
+            string scannerdata = intent?.GetStringExtra("scannerdata") ?? "";
+            string codetype = intent?.GetStringExtra("codetype") ?? "";
+
+         
+        }
+    }
+}

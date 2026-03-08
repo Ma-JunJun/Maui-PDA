@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:ListenBroadcast"
+             xmlns:vm="clr-namespace:ListenBroadcast.vm"
+             xmlns:entity="clr-namespace:ListenBroadcast.Entity"
+             x:Class="ListenBroadcast.MainPage"
+             >
+    <ContentPage.BindingContext>
+        <vm:MainPageVM/>
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="0.5*,0.5*,7*" Background="Pink">
+        <Entry Grid.Row="0" Placeholder="设置监听字段" Text="{Binding Action,Mode=TwoWay}" x:Name="action_input"/>
+        <Grid Grid.Row="1" VerticalOptions="Center" Margin="40,0,40,0">
+            <Button Text="开始监听" HorizontalOptions="Start" Command="{Binding StartListenCommand}" CommandParameter="{Binding Source={x:Reference action_input}}"/>
+            <Button Text="取消监听" HorizontalOptions="End" Command="{Binding StopListenCommand}" CommandParameter="{Binding Source={x:Reference action_input}}"/>
+        </Grid>
+        <ScrollView Grid.Row="2" BackgroundColor="Gray">
+            <CollectionView ItemsSource="{Binding BroadcastDatas}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="entity:BroadcastDataType">
+
+                        <Grid Margin="2">
+                            <BoxView Background="HotPink" CornerRadius="5"/>
+                            <Grid RowDefinitions="auto,auto" ColumnDefinitions="3*,7*" Padding="10,10,10,10">
+
+                                    <Label Grid.Row="0" Grid.Column="0" Text="scannerdata :"/>
+                                    <Label Grid.Row="1" Grid.Column="0" Text="codetype :"/>
+                                    <Label Grid.Row="0" Grid.Column="1" Text="{Binding scannerdata}"/>
+                                <Label Grid.Row="1" Grid.Column="1" Text="{Binding codetype}"/>
+                            </Grid>
+                            
+                        </Grid>
+     
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </ScrollView>
+    </Grid>
+</ContentPage>

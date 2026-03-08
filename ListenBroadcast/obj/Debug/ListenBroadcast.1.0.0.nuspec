@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ListenBroadcast</id>
+    <version>1.0.0</version>
+    <authors>ListenBroadcast</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0-android36.0">
+        <dependency id="CommunityToolkit.Mvvm" version="8.4.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Debug" version="10.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Maui.Controls" version="10.0.20" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\Users\35897\Documents\VSProject\Maui-PDA\ListenBroadcast\bin\Debug\net10.0-android\ListenBroadcast.runtimeconfig.json" target="lib\net10.0-android36.0\ListenBroadcast.runtimeconfig.json" />
+    <file src="D:\Users\35897\Documents\VSProject\Maui-PDA\ListenBroadcast\bin\Debug\net10.0-android\ListenBroadcast.dll" target="lib\net10.0-android36.0\ListenBroadcast.dll" />
+    <file src="D:\Users\35897\Documents\VSProject\Maui-PDA\ListenBroadcast\bin\Debug\net10.0-android\ListenBroadcast.xml" target="lib\net10.0-android36.0\ListenBroadcast.xml" />
+  </files>
+</package>

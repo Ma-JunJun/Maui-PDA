@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast\\ListenBroadcast.csproj|d:\\users\\35897\\documents\\vsproject\\maui-pda\\listenbroadcast\\vm\\mainpagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast\\ListenBroadcast.csproj|solutionrelative:listenbroadcast\\vm\\mainpagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast\\ListenBroadcast.csproj|d:\\users\\35897\\documents\\vsproject\\maui-pda\\listenbroadcast\\entity\\broadcastdatatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast\\ListenBroadcast.csproj|solutionrelative:listenbroadcast\\entity\\broadcastdatatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast.csproj|d:\\users\\35897\\documents\\vsproject\\maui-pda\\listenbroadcast\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BFCAE8DA-F345-4CA4-E1BB-FDBAED487302}|ListenBroadcast.csproj|solutionrelative:listenbroadcast\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BroadcastDataType.cs",
+              "DocumentMoniker": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\Entity\\BroadcastDataType.cs",
+              "RelativeDocumentMoniker": "ListenBroadcast\\Entity\\BroadcastDataType.cs",
+              "ToolTip": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\Entity\\BroadcastDataType.cs",
+              "RelativeToolTip": "ListenBroadcast\\Entity\\BroadcastDataType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T16:00:32.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPageVM.cs",
+              "DocumentMoniker": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\vm\\MainPageVM.cs",
+              "RelativeDocumentMoniker": "ListenBroadcast\\vm\\MainPageVM.cs",
+              "ToolTip": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\vm\\MainPageVM.cs",
+              "RelativeToolTip": "ListenBroadcast\\vm\\MainPageVM.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA8wBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:35:19.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ListenBroadcast\\MainPage.xaml",
+              "ToolTip": "D:\\Users\\35897\\Documents\\VSProject\\Maui-PDA\\ListenBroadcast\\MainPage.xaml",
+              "RelativeToolTip": "ListenBroadcast\\MainPage.xaml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAB4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-07T15:22:08.731Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

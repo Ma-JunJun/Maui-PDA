@@ -1,0 +1,75 @@
+﻿using Android.App;
+using Android.Content;
+using Android.Util;
+using Android.Widget;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using CommunityToolkit.Mvvm.Messaging;
+using CommunityToolkit.Mvvm.Messaging.Messages;
+using Java.Lang;
+using ListenBroadcast.Entity;
+using ListenBroadcast.Services;
+using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.Text;
+
+namespace ListenBroadcast.vm
+{
+    public partial class MainPageVM : ObservableObject
+    {
+        public MainPageVM()
+        {
+            Tag = this.GetType().Name;
+            broadcastDatas = new ObservableCollection<BroadcastDataType>();
+            // Replace MessagingCenter (internal/inaccessible) with CommunityToolkit WeakReferenceMessenger
+            WeakReferenceMessenger.Default.Register<ValueChangedMessage<BroadcastDataType>>(this, (r, msg) =>
+            {
+                BroadcastDatas.Add(msg.Value);
+            });
+        }
+        String Tag;
+        [ObservableProperty]
+        public ObservableCollection<BroadcastDataType> broadcastDatas;
+        BroadcastReceiver receiver;
+
+
+        //https://juejin.cn/post/7136760778098966542 各大PDA品牌扫描后发送的广播，以及传输值名称。
+        [ObservableProperty]
+        private String action = "com.android.server.scannerservice.broadcast";
+
+        [RelayCommand]
+        private void OnStartListen(Entry entry)
+        {
+            entry.IsEnabled = false;
+#pragma warning disable CS8602 // 解引用可能出现空引用。
+            Toast.MakeText(Android.App.Application.Context
+                , "开始监听", ToastLength.Short).Show();
+#pragma warning restore CS8602 // 解引用可能出现空引用。
+            using (var context = Android.App.Application.Context)
+            {
+                receiver = new BroadcastListenService();
+                context.RegisterReceiver(receiver, new IntentFilter(Action));
+            }
+        }
+
+        [RelayCommand]
+        private void OnStopListen(Entry entry)
+        {
+            entry.IsEnabled = true;
+#pragma warning disable CS8602 // 解引用可能出现空引用。
+            Toast.MakeText(Android.App.Application.Context, "停止监听", ToastLength.Short).Show();
+#pragma warning restore CS8602 // 解引用可能出现空引用。
+            using (var context = Android.App.Application.Context)
+            {
+                if (receiver != null)
+                {
+                    context.UnregisterReceiver(receiver);
+                    receiver = null;
+                }
+            }
+        }
+
+        
+    }
+}
